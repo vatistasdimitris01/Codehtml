@@ -1,0 +1,5 @@
+{
+  "name": "HTML Code Studio PWA",
+  "description": "A simple PWA for writing, viewing, and managing HTML code with file history and upload capabilities.",
+  "requestFramePermissions": []
+}
